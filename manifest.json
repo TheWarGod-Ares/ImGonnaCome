@@ -1,0 +1,10 @@
+{
+  "name": "ImGonnaCome",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Shouts 'I'm Gonna Come!', launches a white fireball, then bursts magic missiles at the impact point.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "D1GQ-BlackMagicAPI-1.0.0"
+  ]
+}
